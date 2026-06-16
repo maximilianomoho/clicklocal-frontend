@@ -1,3 +1,4 @@
+import { BackButton } from "@/components/public/BackButton";
 import { PublicacionCard } from "@/components/public/Cards";
 import { PublicHeader } from "@/components/public/PublicHeader";
 import { obtenerComercio, whatsappUrl } from "@/lib/publicData";
@@ -27,6 +28,9 @@ export default async function ComercioPage({
       <PublicHeader />
       <section className="border-b border-sky-100 bg-sky-50">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+          <div className="mb-6">
+            <BackButton />
+          </div>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-700">Comercio local</p>
           <div className="mt-3 flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
             <div>

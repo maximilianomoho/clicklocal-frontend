@@ -1,4 +1,5 @@
 import { ComercioCard, PublicacionCard } from "@/components/public/Cards";
+import { BackButton } from "@/components/public/BackButton";
 import { PublicHeader } from "@/components/public/PublicHeader";
 import { SearchForm } from "@/components/public/SearchForm";
 import { buscarContenido } from "@/lib/publicData";
@@ -17,6 +18,9 @@ export default async function BuscarPage({
     <main className="min-h-screen bg-slate-50 text-slate-900">
       <PublicHeader />
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <div className="mb-6">
+          <BackButton />
+        </div>
         <h1 className="text-3xl font-bold">Buscar en ClickLocal</h1>
         <div className="mt-6">
           <SearchForm defaultValue={consulta} compact />

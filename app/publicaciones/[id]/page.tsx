@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { BackButton } from "@/components/public/BackButton";
 import { PublicHeader } from "@/components/public/PublicHeader";
 import { obtenerPublicacion, whatsappUrl } from "@/lib/publicData";
 import Link from "next/link";
@@ -32,6 +33,10 @@ export default async function PublicacionPage({
     <main className="min-h-screen bg-slate-50 text-slate-900">
       <PublicHeader />
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-2 lg:py-16">
+        <div className="lg:col-span-2">
+          <BackButton />
+        </div>
+
         <div className="overflow-hidden rounded-3xl bg-sky-50">
           {publicacion.imagen_url ? (
             <img
@@ -62,6 +67,12 @@ export default async function PublicacionPage({
                 {publicacion.comercio.nombre_negocio}
               </Link>
               <p className="mt-1 text-sm text-slate-500">{publicacion.comercio.ciudad}</p>
+              <Link
+                href={`/comercios/${publicacion.comercio.id}`}
+                className="mt-4 inline-flex rounded-xl border border-sky-200 px-4 py-2 text-sm font-semibold text-sky-800 transition hover:bg-sky-50"
+              >
+                Ver comercio
+              </Link>
             </div>
           )}
 
