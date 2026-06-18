@@ -17,7 +17,7 @@ export function PublicacionCard({ publicacion }: { publicacion: PublicacionConCo
       href={`/publicaciones/${publicacion.id}`}
       className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
     >
-      <div className="aspect-[4/3] overflow-hidden bg-sky-50">
+      <div className="aspect-[4/3] overflow-hidden bg-[#5DADE2]/15">
         {publicacion.imagen_url ? (
           // Las imágenes ya se guardan como URLs públicas de Supabase Storage.
           <img
@@ -46,9 +46,9 @@ export function ComercioCard({ comercio }: { comercio: ComercioPublico }) {
   return (
     <Link
       href={`/comercios/${comercio.id}`}
-      className="rounded-2xl border border-sky-100 bg-gradient-to-br from-white to-sky-50 p-5 transition hover:border-sky-200 hover:shadow-md"
+      className="rounded-2xl border border-[#5DADE2]/30 bg-gradient-to-br from-white to-[#5DADE2]/15 p-5 transition hover:border-sky-200 hover:shadow-md"
     >
-      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-100 text-lg font-bold text-sky-800">
+      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#5DADE2]/30 text-lg font-bold text-sky-800">
         {comercio.nombre_negocio.charAt(0).toUpperCase()}
       </div>
       <h3 className="mt-4 text-lg font-bold text-slate-900">{comercio.nombre_negocio}</h3>

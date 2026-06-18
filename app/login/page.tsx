@@ -7,7 +7,7 @@ import { supabaseBrowser } from "@/lib/supabaseBrowser";
 export default function LoginPage() {
   const router = useRouter();
 
-  const [email, setEmail] = useState("burgerrio@test.com");
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [mensaje, setMensaje] = useState("");
   const [cargando, setCargando] = useState(false);
@@ -53,6 +53,7 @@ export default function LoginPage() {
           <input
             value={email}
             onChange={(e) => setEmail(e.target.value)}
+            placeholder="tunegocio@email.com"
             className="mb-4 w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none"
           />
 
@@ -71,11 +72,28 @@ export default function LoginPage() {
           )}
 
           <button
+            type="button"
             onClick={ingresar}
             disabled={cargando}
             className="w-full rounded-2xl bg-slate-900 px-5 py-4 font-bold text-white disabled:opacity-50"
           >
             {cargando ? "Ingresando..." : "Ingresar"}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => router.push("/registro-comercio")}
+            className="mt-3 w-full rounded-2xl bg-slate-100 px-5 py-4 font-bold text-slate-800"
+          >
+            Quiero publicar mi comercio
+          </button>
+
+          <button
+            type="button"
+            onClick={() => router.push("/recuperar-password")}
+            className="mt-3 w-full rounded-2xl bg-white px-5 py-4 font-bold text-slate-700 ring-1 ring-slate-200"
+          >
+            Olvidé mi contraseña
           </button>
         </div>
       </section>

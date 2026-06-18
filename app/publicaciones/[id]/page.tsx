@@ -37,7 +37,7 @@ export default async function PublicacionPage({
           <BackButton />
         </div>
 
-        <div className="overflow-hidden rounded-3xl bg-sky-50">
+        <div className="overflow-hidden rounded-3xl bg-[#5DADE2]/15">
           {publicacion.imagen_url ? (
             <img
               src={publicacion.imagen_url}

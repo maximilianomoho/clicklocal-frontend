@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { supabaseBrowser } from "@/lib/supabaseBrowser";
 
@@ -501,12 +502,21 @@ export default function MisPublicacionesPage() {
               )}
             </div>
 
-            <button
-              onClick={salir}
-              className="rounded-2xl bg-slate-900 px-4 py-3 text-sm font-bold text-white"
-            >
-              Salir
-            </button>
+            <div className="flex flex-col gap-2 sm:flex-row">
+              <Link
+                href="/"
+                className="rounded-2xl border border-slate-300 bg-white px-4 py-3 text-center text-sm font-bold text-slate-800 transition hover:bg-slate-50"
+              >
+                Ir a la plataforma
+              </Link>
+
+              <button
+                onClick={salir}
+                className="rounded-2xl bg-slate-900 px-4 py-3 text-sm font-bold text-white"
+              >
+                Salir
+              </button>
+            </div>
           </div>
 
           {comercio && (

@@ -26,7 +26,7 @@ export default async function ComercioPage({
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
       <PublicHeader />
-      <section className="border-b border-sky-100 bg-sky-50">
+      <section className="border-b border-[#5DADE2]/30 bg-[#5DADE2]/15">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
           <div className="mb-6">
             <BackButton />

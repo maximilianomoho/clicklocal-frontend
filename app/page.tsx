@@ -11,7 +11,7 @@ export default async function Home() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
       <PublicHeader />
-      <section className="bg-gradient-to-b from-sky-100 to-slate-50 px-4 py-16 sm:py-24">
+      <section className="bg-gradient-to-b from-[#5DADE2]/30 to-slate-50 px-4 py-16 sm:py-24">
         <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
           <span className="rounded-full bg-white/80 px-4 py-2 text-sm font-semibold text-sky-800">
             Comprá cerca, encontrá fácil
